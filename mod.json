@@ -1,0 +1,9 @@
+{
+  "id": "litematica",
+  "name": "Litematica",
+  "version": "0.1.0",
+  "api": 1,
+  "author": "xpncvr",
+  "description": "Area selections you can nudge, save and load, .litematic and .schem placements shown as region boxes, and material lists for both, ghost blocks with wrong blocks marked red, and building the placement with commands or by hand.",
+  "permissions": ["files"]
+}
